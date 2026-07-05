@@ -1,0 +1,5 @@
+sku,name,category,price,stock_quantity
+ABC-1001,Laptop Dell,Laptop,15000000,10
+ABC-1002,Laptop Asus,Laptop,18000000,5
+ABC-1003,Mouse Logitech,Accessory,500000,30
+ABC-1004,Keyboard AKKO,Accessory,1200000,15
